@@ -1,0 +1,353 @@
+body{
+    font-family: "Noto Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    overflow: scroll;
+    background-image: linear-gradient(180deg, #040918 0%, #091540 100%);
+    color: var(--neutral-0);
+    align-items: center;
+}
+
+/* Theme Container */
+.theme-container{
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--neutral-800);
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+.theme{
+    background-color: var(--neutral-700);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    border: 1px solid hsl(226, 11%, 37%);
+}
+
+.theme:hover{
+    border: 1px solid hsl(227, 75%, 14%);
+    background-color: var(--neutral-600);
+    box-shadow:  0 0 0 1px hsl(3, 71%, 56%); 
+}
+
+/* Selection container */
+.selection-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin-bottom: 1rem;
+}
+
+.selection-container h1{
+    font-weight: 700;
+}
+
+.filter-container{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.selection-container p{
+    font-weight: 500;
+}
+
+.filter-button{
+    background-color: var(--neutral-700);
+    color: var(--neutral-0);
+    border: 0;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.filter-button:hover{
+    border: 1px solid hsl(227, 75%, 14%);
+    background-color: var(--neutral-600);
+    box-shadow:  0 0 0 1px hsl(3, 71%, 56%); 
+}
+
+/* Extentions container */
+.extentions-container{
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.apps-container{
+    width: 375px;
+    background-color: var(--neutral-800);
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border-radius: 0.8rem;
+    border: 1px solid hsl(226, 11%, 37%);
+}
+
+.apps-infos{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: start;
+    text-align: start;
+}
+
+.apps-infos img{
+    margin-bottom: 3rem; 
+}
+
+
+.description h3{
+    color: var(--neutral-0); 
+    margin-bottom: 0.5rem;
+}
+
+.description p{
+    font-size: 15px;
+}
+
+.description{
+    color: var(--neutral-300);
+}
+
+/* Remove container */
+
+.remove-switch-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.remove-button{
+    background-color: var(--neutral-800);
+    color: var(--neutral-0);
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    border: 1px solid hsl(226, 11%, 37%);
+}
+
+.remove-button:hover{
+    border: 1px solid hsl(227, 75%, 14%);
+    background-color: var(--neutral-600);
+    box-shadow:  0 0 0 1px hsl(3, 71%, 56%); 
+    transition: 0.2s ease-in-out;
+}
+
+.switch{
+    width: 50px;
+    height: 25px;
+    background-color: var(--neutral-600);
+    border: 1px none;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.switch:hover{
+    border: 1px solid hsl(227, 75%, 14%);
+    background-color: var(--neutral-600);
+    box-shadow:  0 0 0 1px hsl(3, 71%, 56%); 
+    transition: 0.2s ease-in-out;
+}
+
+.ball{
+    background-color: var(--neutral-0);
+    width: 25px;
+    height: 25px;
+    border-radius: 100%;
+    transform: scale(0.8);
+    transition: 0.2s ease-in-out;
+}
+
+/* Hide theme icon */
+.hide{
+    display: none;
+}
+
+/* Light theme */
+.light{
+
+}
+
+.light.container{
+    background-image: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);;
+}
+
+.light .theme-container{
+    background-color: var(--neutral-0);
+}
+
+.light .theme{
+    background-color: var(--neutral-100);
+}
+
+.light .theme:hover{
+    border: 1px solid hsl(200, 60%, 99%);
+    box-shadow:  0 0 0 1px hsl(3, 71%, 56%); 
+}
+
+/* Selection container */
+.light .selection-container h1{
+    font-weight: 700;
+    color: var(--neutral-900);
+}
+
+.light .filter-button{
+    background-color: var(--neutral-0);
+    color: var(--neutral-900);
+    border: 1px solid hsl(0, 0%, 78%);
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.light .filter-button:hover{
+    border: 1px solid hsl(200, 60%, 99%);
+    box-shadow:  0 0 0 1px hsl(3, 71%, 56%); 
+    background-color: var(--neutral-100);
+}
+
+/* Extention container */
+.light .apps-container{
+    background-color: var(--neutral-0);
+    border: 1px solid hsl(226, 11%, 37%);
+}
+
+.light .description h3{
+    color: var(--neutral-900); 
+}
+
+.light .description{
+    color: var(--neutral-700);
+}
+
+/* Remove container */
+.light .remove-button{
+    background-color: var(--neutral-0);
+    color: var(--neutral-900);
+    border: 1px solid hsl(0, 0%, 78%);
+}
+
+.light .remove-button:hover{
+    border: 1px solid hsl(200, 60%, 99%);
+    box-shadow:  0 0 0 1px hsl(3, 71%, 56%); 
+    background-color: var(--neutral-100);
+    transition: 0.2s ease-in-out;
+}
+
+.light .switch{
+    background-color: var(--neutral-300);
+}
+
+.light .switch:hover{
+    border: 1px solid hsl(200, 60%, 99%);
+    background-color: var(--neutral-300);
+    box-shadow:  0 0 0 1px hsl(3, 77%, 44%); 
+    transition: 0.2s ease-in-out;
+}
+
+/* Filter color change */
+.selected-filter{
+    background-color: var(--red-400);
+    color: var(--neutral-900);
+}
+
+.selected-filter:hover{
+    border: 1px solid hsl(227, 75%, 14%);
+    box-shadow:  0 0 0 1px hsl(3, 71%, 56%); 
+    transition: 0.2s ease-in-out;
+    background-color: var(--red-400);
+}
+
+.light .selected-filter{
+    background-color: var(--red-700);
+    color: var(--neutral-0);
+}
+
+.light .selected-filter:hover{
+    border: 1px solid hsl(200, 60%, 99%);
+    background-color: var(--red-700);
+    box-shadow:  0 0 0 1px hsl(3, 77%, 44%); 
+    transition: 0.2s ease-in-out;
+}
+
+/* Ball slide */
+.slide{
+    transition: 0.2s ease-in-out;
+    translate: 100%;
+}
+
+.switch.active{
+    background-color: var(--red-400);
+}
+
+.switch.active:hover{
+    background-color: var(--red-400);
+}
+
+.light .switch.active{
+    background-color: var(--red-700);
+}
+
+.light .switch.active:hover{
+    background-color: var(--red-700);
+}
+
+.removed{
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Footer */
+.attribution { 
+    margin-top: 2rem;
+    font-size: 11px; text-align: center; 
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}

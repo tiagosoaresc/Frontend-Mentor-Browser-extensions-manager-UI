@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/fonts.css">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/media-query.css">
+
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="theme-container">
+      <img src="./images/logo.svg" alt="logo-icon">
+
+      <button class="theme">
+        <img src="./images/icon-sun.svg" alt="sun-icon" class="sun">
+        <img src="./images/icon-moon.svg" alt="moon-icon" class="moon hide">
+      </button>
+    </section>
+
+    <section class="selection-container">
+      <h1>Extensions List</h1>
+
+      <div class="filter-container">
+
+        <button class="filter-button">
+          <p>All</p>
+        </button>
+
+        <button class="filter-button">
+          <p>Active</p>
+        </button>
+
+        <button class="filter-button">
+          <p>Inactive</p>
+        </button>
+      </div>
+    </section>
+
+    <section class="extentions-container">
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-devlens.svg" alt="devlens-logo">
+
+          <div class="description">
+            <h3>DevLens</h3>
+
+            <p>Quickly inspect page layouts and visualize element boundaries.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-style-spy.svg" alt="style-spy-logo">
+
+          <div class="description">
+            <h3>StyleSpy</h3>
+
+            <p>Instantly analyze and copy CSS from any webpage element.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-speed-boost.svg" alt="speed-boost-logo">
+
+          <div class="description">
+            <h3>SpeedBoost</h3>
+
+            <p>Optimizes browser resource usage to accelerate page loading.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-json-wizard.svg" alt="json-wizard-logo">
+
+          <div class="description">
+            <h3>JSONWizard</h3>
+
+            <p>Formats, validates, and prettifies JSON responses in-browser.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-tab-master-pro.svg" alt="tabMaster-logo">
+
+          <div class="description">
+            <h3>TabMaster Pro</h3>
+
+            <p>Organizes browser tabs into groups and sessions.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-viewport-buddy.svg" alt="viewport-buddy-logo">
+
+          <div class="description">
+            <h3>ViewportBuddy</h3>
+
+            <p>Simulates various screen resolutions directly within the browser.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-markup-notes.svg" alt="markup-notes-logo">
+
+          <div class="description">
+            <h3>Markup Notes</h3>
+
+            <p>Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-grid-guides.svg" alt="grid-guides-logo">
+
+          <div class="description">
+            <h3>GridGuides</h3>
+
+            <p>Overlay customizable grids and alignment guides on any webpage.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-palette-picker.svg" alt="palette-picker-logo">
+
+          <div class="description">
+            <h3>Palette Picker</h3>
+
+            <p>Instantly extracts color palettes from any webpage.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-link-checker.svg" alt="link-checker-logo">
+
+          <div class="description">
+            <h3>LinkChecker</h3>
+
+            <p>Scans and highlights broken links on any page.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-dom-snapshot.svg" alt="dom-snapshot-logo">
+
+          <div class="description">
+            <h3>DOM Snapshot</h3>
+
+            <p>Capture and export DOM structures quickly.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    
+      <div class="apps-container">
+        <div class="apps-infos">
+          <img src="./images/logo-console-plus.svg" alt="console-plus-logo">
+
+          <div class="description">
+            <h3>ConsolePlus</h3>
+
+            <p>Enhanced developer console with advanced filtering and logging.</p>
+          </div>
+        </div>
+
+        <div class="remove-switch-container">
+          <button class="remove-button">Remove</button>
+
+          <button class="switch">
+            <div class="ball"></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+       <div class="attribution">Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+       Coded by <a href="#">Tiago Soares de Carvalho</a>.
+       </div>
+    </footer>
+  </main>
+
+  <script src="./index.js"></script>
+
+</body>
+</html>
